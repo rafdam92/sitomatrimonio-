@@ -1,7 +1,7 @@
 /* countdown.js — live al 24 Luglio 2027 ore 11:00 */
 
 (function () {
-  const TARGET = new Date('2027-07-24T11:00:00').getTime();
+  const TARGET = new Date('2027-07-24T16:00:00').getTime();
   const pad = (n, l = 2) => String(n).padStart(l, '0');
 
   function tick() {
